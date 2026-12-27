@@ -1,9 +1,9 @@
 {
-  "versionCode": 150,
-  "versionName": "1.50",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v1.50/BeatKite.apk",
-  "sha256": "25830c3063b0d0bfe5917d843020a23402a6301ef3eeec50fdc13a2470525418",
-  "changelog": "V1.50: Google login \u2014 full YouTube Music client (your playlists, liked, history, library sync), glass chrome legibility fix, premium theme rework, cover alignment, greeting fix",
+  "versionCode": 200,
+  "versionName": "2.00",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.00/BeatKite.apk",
+  "sha256": "63a66013985df84afb7c40f73a0af189908496c26101f1b5d1d165c679cf10bc",
+  "changelog": "V2.00 mega update: Night Kite dark icon, stronger glass blur, downloads fixed with options, playlist import + full YT Music sync, player skins, kinetic lyrics, stats, widget, phone remote, SoundCloud, smart playlists",
   "mandatory": false,
-  "signature": "MEQCIA0r4cK71Cs0P6WGY45Fz8V5LR2+qg4s2/CYFBD2t1nSAiBDSrvMGypLJ2/IER46ItTA6UA+DDaKugKzeatRXIDTrg=="
+  "signature": "MEQCIDG9L9gjKPqijm00vTVc/aAAOkx1PBUrI7Y8jW9fINIWAiAqKH2zYPff8Y+SoXmH+N8BoDPxzYbZulLOZqJgECn8EA=="
 }
