@@ -1,9 +1,9 @@
 {
-  "versionCode": 120,
-  "versionName": "1.20",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v1.20/BeatKite.apk",
-  "sha256": "980d2578db4e068f51ce5c29278117a2bedfec3052215096f1975fc996e2726c",
-  "changelog": "V1.20: online playback rebuilt (VISIONOS + visitor session, verified streams), clean white theme + glass nav/mini player, stream test in Settings",
+  "versionCode": 130,
+  "versionName": "1.30",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v1.30/BeatKite.apk",
+  "sha256": "e7a745e4ae6e808457cf622e00796cd0dc4386803f78cffeac9fd159ff2a861d",
+  "changelog": "V1.30: true iOS Glass backdrop blur, Wrapped stats, backup/restore, stream quality + data saver wired, crossfade, playlist rename/delete/remove, Bangla nav, lyric share",
   "mandatory": false,
-  "signature": "MEYCIQDER+Ep1JrFMHhkV19McNcJzAShDhTE5fi1KJ7hLsA0FAIhALQNecQLvbgrz8QkO3StyNJXKEEBc7Hcb2cZQImneK9z"
+  "signature": "MEUCIQDvbSpWb43A0cb7OartGVAMvF2cHttboEOMQ3Q52gykowIgATwBWyErhmvZZGlYB9GljjIE2G4LOTAWlfSHwKfI5Qg="
 }
