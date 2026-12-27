@@ -1,9 +1,9 @@
 {
-  "versionCode": 230,
-  "versionName": "2.30",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.30/BeatKite.apk",
-  "sha256": "70981c61dad7a8e8ca7444682e4c0a4ad4e28e479c73aa83c36be9bfb968756c",
-  "changelog": "V2.30: iOS Glass crash fix, audio/video toggle metadata+position fix, selectable video resolution + iOS glass video controls, sharp HD artwork, theme pack (Purple Glass/Neon Power/Sunset/Ocean), guest profile name+photo, premium mood cards",
+  "versionCode": 240,
+  "versionName": "2.40",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.40/BeatKite.apk",
+  "sha256": "86768836fbc7753bda23cefc6200aee8a0ffe753d8d1808b49eb2ef9165e4d24",
+  "changelog": "Guest photo crop editor, reliable Home thumbnails, proper back stack, Featured real artwork, QR phone remote, lyrics translation, Rose Gold + Midnight Blue themes",
   "mandatory": false,
-  "signature": "MEQCIFmJKyHsgjFi2Juq8LUpe5DtwVdjFcE4wzUlNB0kWHsaAiBoboxTQCxTlmosbO0u3gOH7hiRMlYP6ON/9E0lpjiusQ=="
+  "signature": "MEQCIBJMsENqn124B2ZSt2zJVkFECR7W6aL6eS8UxlwmAVYVAiB3toe8hO0YXjTUuwla/O5jS4UZlCzMEeVn2U/8D5jDSg=="
 }
