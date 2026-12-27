@@ -1,9 +1,9 @@
 {
-  "versionCode": 240,
-  "versionName": "2.40",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.40/BeatKite.apk",
-  "sha256": "86768836fbc7753bda23cefc6200aee8a0ffe753d8d1808b49eb2ef9165e4d24",
-  "changelog": "Guest photo crop editor, reliable Home thumbnails, proper back stack, Featured real artwork, QR phone remote, lyrics translation, Rose Gold + Midnight Blue themes",
+  "versionCode": 250,
+  "versionName": "2.50",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.50/BeatKite.apk",
+  "sha256": "b457c84eeada866a62ee07ddfee7596c88bb9e9678b55a1c074dc57e814d0d00",
+  "changelog": "Immersive player, Wrapped stories, Library/Local redesign, login crash fix",
   "mandatory": false,
-  "signature": "MEQCIBJMsENqn124B2ZSt2zJVkFECR7W6aL6eS8UxlwmAVYVAiB3toe8hO0YXjTUuwla/O5jS4UZlCzMEeVn2U/8D5jDSg=="
+  "signature": "MEYCIQD4fFDJDZuYkp/W7GhTLHrsF8e+cSrdLITB08gWQTGO1QIhAIDWPpvBDJbIV1yr/jufaMrE2xXXl7dkvocOlT4hai5i"
 }
