@@ -1,9 +1,9 @@
 {
-  "versionCode": 140,
-  "versionName": "1.40",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v1.40/BeatKite.apk",
-  "sha256": "ed3a2adb3c490d6326556952b0c65039c6afd7764e198b8a5480754bbcdcf798",
-  "changelog": "V1.40: much stronger glass blur (background clearly visible through nav/mini player/sheets), tap animation on every tap (press scale + spring, play/pause + like morph)",
+  "versionCode": 150,
+  "versionName": "1.50",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v1.50/BeatKite.apk",
+  "sha256": "25830c3063b0d0bfe5917d843020a23402a6301ef3eeec50fdc13a2470525418",
+  "changelog": "V1.50: Google login \u2014 full YouTube Music client (your playlists, liked, history, library sync), glass chrome legibility fix, premium theme rework, cover alignment, greeting fix",
   "mandatory": false,
-  "signature": "MEYCIQDl3wL3lZw8waHylJAWEodpc3j22NxblM2wuJgItMNMOwIhAKqKG9qFF6l9OFtcE3H6Wn7l9B4IstBXbAM++mf6jmoM"
+  "signature": "MEQCIA0r4cK71Cs0P6WGY45Fz8V5LR2+qg4s2/CYFBD2t1nSAiBDSrvMGypLJ2/IER46ItTA6UA+DDaKugKzeatRXIDTrg=="
 }
