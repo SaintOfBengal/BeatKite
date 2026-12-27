@@ -1,9 +1,9 @@
 {
-  "versionCode": 210,
-  "versionName": "2.10",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.10/BeatKite.apk",
-  "sha256": "e5a884a2e6f763b264b391aa36573917db149bb57844bed376e2e40f26ba0fe2",
-  "changelog": "V2.10 fix-all: glass/sheet legibility, account playlists + liked music synced, clean Now Playing, honest counts",
+  "versionCode": 220,
+  "versionName": "2.20",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.20/BeatKite.apk",
+  "sha256": "1fa2bfb2390ad6107d6752f241769a2dedd18f50a13a47de0771ee18d7be4781",
+  "changelog": "V2.20: playlist + full liked sync (no 100 cap), Audio/Video toggle, download progress notification + in-app, HD covers, stronger blur, 120Hz, smoother motion, Android Auto",
   "mandatory": false,
-  "signature": "MEUCIQCT8l8B1umkwaVM36XRnNhvV603NAjinan45ePko8M1pAIgfHBZ3rdyGvAZ5EshtFTRegtAnm6E0Phf/zGzxPdl4Yg="
+  "signature": "MEYCIQD9ZVwgYPaVEK7dq1L5GMNHd/69K5EQKC4lQc+vgE7k3QIhALUq+GlOkTUH7v0ZtUS3yXrOk3MavEs8Bi6Iv+9GQJ+2"
 }
