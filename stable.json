@@ -1,9 +1,9 @@
 {
-  "versionCode": 110,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v1.10/BeatKite.apk",
-  "sha256": "b94db7b815e184875083a2c0a4319a08d1143ccaa802fb276bacf513a63cd332",
-  "changelog": "V1.10: online playback fix (multi-client stream chain + retry), Bass/EQ audio-session fix, theme contrast + light liquid glass, version pill, smoother tab switching.",
+  "versionCode": 120,
+  "versionName": "1.20",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v1.20/BeatKite.apk",
+  "sha256": "980d2578db4e068f51ce5c29278117a2bedfec3052215096f1975fc996e2726c",
+  "changelog": "V1.20: online playback rebuilt (VISIONOS + visitor session, verified streams), clean white theme + glass nav/mini player, stream test in Settings",
   "mandatory": false,
-  "signature": "MEUCIEVBMXFcDOmCPAwP2VXL6yyvG1GSQ/wn2TVLFAiCfDiXAiEAy/+DP+VoGfp+A8rf46SkKvgqwqILtbUn+miIOrI7VXU="
+  "signature": "MEYCIQDER+Ep1JrFMHhkV19McNcJzAShDhTE5fi1KJ7hLsA0FAIhALQNecQLvbgrz8QkO3StyNJXKEEBc7Hcb2cZQImneK9z"
 }
