@@ -1,9 +1,9 @@
 {
-  "versionCode": 200,
-  "versionName": "2.00",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.00/BeatKite.apk",
-  "sha256": "63a66013985df84afb7c40f73a0af189908496c26101f1b5d1d165c679cf10bc",
-  "changelog": "V2.00 mega update: Night Kite dark icon, stronger glass blur, downloads fixed with options, playlist import + full YT Music sync, player skins, kinetic lyrics, stats, widget, phone remote, SoundCloud, smart playlists",
+  "versionCode": 210,
+  "versionName": "2.10",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.10/BeatKite.apk",
+  "sha256": "e5a884a2e6f763b264b391aa36573917db149bb57844bed376e2e40f26ba0fe2",
+  "changelog": "V2.10 fix-all: glass/sheet legibility, account playlists + liked music synced, clean Now Playing, honest counts",
   "mandatory": false,
-  "signature": "MEQCIDG9L9gjKPqijm00vTVc/aAAOkx1PBUrI7Y8jW9fINIWAiAqKH2zYPff8Y+SoXmH+N8BoDPxzYbZulLOZqJgECn8EA=="
+  "signature": "MEUCIQCT8l8B1umkwaVM36XRnNhvV603NAjinan45ePko8M1pAIgfHBZ3rdyGvAZ5EshtFTRegtAnm6E0Phf/zGzxPdl4Yg="
 }
