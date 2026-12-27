@@ -1,9 +1,9 @@
 {
-  "versionCode": 260,
-  "versionName": "2.60",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.60/BeatKite.apk",
-  "sha256": "7b79443cf285df21764468decdaf5b26fc440b00fce2cf84f340dabb7bfaa922",
-  "changelog": "Unknown fix, YT sync, Wrapped Home-only+sound, back stack, premium icons, 3 themes, ambient blend",
+  "versionCode": 270,
+  "versionName": "2.70",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.70/BeatKite.apk",
+  "sha256": "5416a644a5069b1d293c655f4503aa5c971baf6b26226178baddbad7f83e6cd7",
+  "changelog": "Video removed (audio-only stability), smart cache, BeatKite account + MongoDB cloud sync, karaoke lyrics",
   "mandatory": false,
-  "signature": "MEUCIA97VWaFrHQic4Gmfy7FsIQnC5Q52JnuZv8XxF9fOVetAiEAznWv6GsxcPyUv+XdWM/LQKiohPoBMefbqi0IxMNgoi4="
+  "signature": "MEQCIFi1jXa7O6k4gVEPDcWB2VNlBrTME913+TboK3p/2/nNAiBoBw7EJhCM9e1wD0Nmo7NGRXduSx6VLTQmVZJkO/+KwA=="
 }
