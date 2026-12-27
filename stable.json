@@ -1,9 +1,9 @@
 {
-  "versionCode": 130,
-  "versionName": "1.30",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v1.30/BeatKite.apk",
-  "sha256": "e7a745e4ae6e808457cf622e00796cd0dc4386803f78cffeac9fd159ff2a861d",
-  "changelog": "V1.30: true iOS Glass backdrop blur, Wrapped stats, backup/restore, stream quality + data saver wired, crossfade, playlist rename/delete/remove, Bangla nav, lyric share",
+  "versionCode": 140,
+  "versionName": "1.40",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v1.40/BeatKite.apk",
+  "sha256": "ed3a2adb3c490d6326556952b0c65039c6afd7764e198b8a5480754bbcdcf798",
+  "changelog": "V1.40: much stronger glass blur (background clearly visible through nav/mini player/sheets), tap animation on every tap (press scale + spring, play/pause + like morph)",
   "mandatory": false,
-  "signature": "MEUCIQDvbSpWb43A0cb7OartGVAMvF2cHttboEOMQ3Q52gykowIgATwBWyErhmvZZGlYB9GljjIE2G4LOTAWlfSHwKfI5Qg="
+  "signature": "MEYCIQDl3wL3lZw8waHylJAWEodpc3j22NxblM2wuJgItMNMOwIhAKqKG9qFF6l9OFtcE3H6Wn7l9B4IstBXbAM++mf6jmoM"
 }
