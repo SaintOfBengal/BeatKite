@@ -1,9 +1,9 @@
 {
-  "versionCode": 250,
-  "versionName": "2.50",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.50/BeatKite.apk",
-  "sha256": "b457c84eeada866a62ee07ddfee7596c88bb9e9678b55a1c074dc57e814d0d00",
-  "changelog": "Immersive player, Wrapped stories, Library/Local redesign, login crash fix",
+  "versionCode": 260,
+  "versionName": "2.60",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.60/BeatKite.apk",
+  "sha256": "7b79443cf285df21764468decdaf5b26fc440b00fce2cf84f340dabb7bfaa922",
+  "changelog": "Unknown fix, YT sync, Wrapped Home-only+sound, back stack, premium icons, 3 themes, ambient blend",
   "mandatory": false,
-  "signature": "MEYCIQD4fFDJDZuYkp/W7GhTLHrsF8e+cSrdLITB08gWQTGO1QIhAIDWPpvBDJbIV1yr/jufaMrE2xXXl7dkvocOlT4hai5i"
+  "signature": "MEUCIA97VWaFrHQic4Gmfy7FsIQnC5Q52JnuZv8XxF9fOVetAiEAznWv6GsxcPyUv+XdWM/LQKiohPoBMefbqi0IxMNgoi4="
 }
