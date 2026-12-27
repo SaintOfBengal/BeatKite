@@ -1,9 +1,9 @@
 {
-  "versionCode": 220,
-  "versionName": "2.20",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.20/BeatKite.apk",
-  "sha256": "1fa2bfb2390ad6107d6752f241769a2dedd18f50a13a47de0771ee18d7be4781",
-  "changelog": "V2.20: playlist + full liked sync (no 100 cap), Audio/Video toggle, download progress notification + in-app, HD covers, stronger blur, 120Hz, smoother motion, Android Auto",
+  "versionCode": 230,
+  "versionName": "2.30",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.30/BeatKite.apk",
+  "sha256": "70981c61dad7a8e8ca7444682e4c0a4ad4e28e479c73aa83c36be9bfb968756c",
+  "changelog": "V2.30: iOS Glass crash fix, audio/video toggle metadata+position fix, selectable video resolution + iOS glass video controls, sharp HD artwork, theme pack (Purple Glass/Neon Power/Sunset/Ocean), guest profile name+photo, premium mood cards",
   "mandatory": false,
-  "signature": "MEYCIQD9ZVwgYPaVEK7dq1L5GMNHd/69K5EQKC4lQc+vgE7k3QIhALUq+GlOkTUH7v0ZtUS3yXrOk3MavEs8Bi6Iv+9GQJ+2"
+  "signature": "MEQCIFmJKyHsgjFi2Juq8LUpe5DtwVdjFcE4wzUlNB0kWHsaAiBoboxTQCxTlmosbO0u3gOH7hiRMlYP6ON/9E0lpjiusQ=="
 }
