@@ -38,6 +38,8 @@ BeatKite is a premium Android music and video player built for people who live i
 
 ### [BeatKite V4.90](https://github.com/SaintOfBengal/BeatKite/releases)
 
+Download file: [`BeatKite-V4.90.apk`](https://github.com/SaintOfBengal/BeatKite/releases/download/v4.90/BeatKite-V4.90.apk)
+
 - Logo artwork now reads **BeatKite** everywhere — splash, login and About, same design
 - Search keyboard auto-hides on submit/suggestion, cursor at end
 - All previous features unchanged

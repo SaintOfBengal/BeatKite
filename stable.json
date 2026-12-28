@@ -1,9 +1,9 @@
 {
   "versionCode": 490,
   "versionName": "4.90",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v4.90/BeatKite.apk",
+  "apkUrl": "https://github.com/SaintOfBengal/BeatKite/releases/download/v4.90/BeatKite-V4.90.apk",
   "sha256": "a90ee8e5407d1c208542ff47ebf0007a7900a0ad5d3873b1fa2ab0f0b632c0a1",
   "changelog": "V4.90: logo artwork now reads BeatKite everywhere (splash, login, About \u2014 same design), search keyboard auto-hides on submit/suggestion with cursor at end. All V4.70/V4.80 features unchanged.",
   "mandatory": false,
-  "signature": "MEQCIHsDLzi79GT8MwAQmBDSjZ4BSccB2Y/4JMPQO5LkmlneAiBqSh+qbAsncjNPngtV2aRAnqX3OtTLJMqv8rQUilVrmQ=="
+  "signature": "MEUCIAU5fxGEPJo+86gInBJbYVg9l2snJtVDcSILr8czjCy/AiEAs9UjqM8r8tMBuwLZoXn+GQzRsNxb8y/L05tBOs5/8Pc="
 }
