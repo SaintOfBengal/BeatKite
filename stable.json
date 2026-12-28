@@ -1,9 +1,9 @@
 {
-  "versionCode": 270,
-  "versionName": "2.70",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v2.70/BeatKite.apk",
-  "sha256": "5416a644a5069b1d293c655f4503aa5c971baf6b26226178baddbad7f83e6cd7",
-  "changelog": "Video removed (audio-only stability), smart cache, BeatKite account + MongoDB cloud sync, karaoke lyrics",
+  "versionCode": 460,
+  "versionName": "4.60",
+  "apkUrl": "https://github.com/SaintOfBengal/bitkite-updates/releases/download/v4.60/BitKite.apk",
+  "sha256": "6e37a9acf70749854cd9765ef83a0239a134df2bd7d083b85a4d71177ed02453",
+  "changelog": "V4.60: MX-style video player (top-right menu with every feature, quick chips + expanded grid, Previous/Next in folder queue, blue seek, screenshot to Pictures, background play, rotation lock, night mode, customise items, shuffle/loop/mute/sleep timer/A-B repeat/equalizer/speed, HW-SW decoder, subtitle/audio tracks, aspect, PiP); honest enhancers (FPS Booster 120Hz + low-latency, Colour Enhancer saturation/contrast, Resolution Enhancer display-res upscale); fresh kite-cut mood/radio cards (glass only iOS Glass themes); player drag-down lag fix + 120fps transform-only morph; long song names truly fixed everywhere with measured autosize.",
   "mandatory": false,
-  "signature": "MEQCIFi1jXa7O6k4gVEPDcWB2VNlBrTME913+TboK3p/2/nNAiBoBw7EJhCM9e1wD0Nmo7NGRXduSx6VLTQmVZJkO/+KwA=="
+  "signature": "MEUCIQDoWtZ6xuTOtd62deG70sMmcjXU/eZ7C29ozL2rLaRPGAIgP4Bhc7lnDJbUnkr0F4aSxl5bGHB0ILwXq+SaRQMbK7g="
 }
