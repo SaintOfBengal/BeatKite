@@ -1,9 +1,9 @@
 {
-  "versionCode": 460,
-  "versionName": "4.60",
-  "apkUrl": "https://github.com/SaintOfBengal/bitkite-updates/releases/download/v4.60/BitKite.apk",
-  "sha256": "6e37a9acf70749854cd9765ef83a0239a134df2bd7d083b85a4d71177ed02453",
-  "changelog": "V4.60: MX-style video player (top-right menu with every feature, quick chips + expanded grid, Previous/Next in folder queue, blue seek, screenshot to Pictures, background play, rotation lock, night mode, customise items, shuffle/loop/mute/sleep timer/A-B repeat/equalizer/speed, HW-SW decoder, subtitle/audio tracks, aspect, PiP); honest enhancers (FPS Booster 120Hz + low-latency, Colour Enhancer saturation/contrast, Resolution Enhancer display-res upscale); fresh kite-cut mood/radio cards (glass only iOS Glass themes); player drag-down lag fix + 120fps transform-only morph; long song names truly fixed everywhere with measured autosize.",
+  "versionCode": 480,
+  "versionName": "4.80",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v4.80/BeatKite.apk",
+  "sha256": "986a51000a537f55586e963e9c4f7a8fe1152bdcc3214d03fd278679a7b33cf8",
+  "changelog": "V4.80: BeatKite name back everywhere (logo unchanged), Folders + most-used first in Local, Bass and EQ separate On/Off (EQ Flat + Off by default), clean sliders everywhere. Fresh install (new package); sign in with Google to restore everything \u2014 keep old app until restore verified.",
   "mandatory": false,
-  "signature": "MEUCIQDoWtZ6xuTOtd62deG70sMmcjXU/eZ7C29ozL2rLaRPGAIgP4Bhc7lnDJbUnkr0F4aSxl5bGHB0ILwXq+SaRQMbK7g="
+  "signature": "MEYCIQCeq1jiiVcGNyucAi0Aums80LjclJYcJvaRJe9biYiCEQIhAMUd/gz+WpExBjkvG6kBhfEHdvHyrpGal+qDRlxAZ6hL"
 }
