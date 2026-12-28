@@ -6,14 +6,14 @@
 
 **Music, video and your whole library — in one smooth, beautiful app.**
 
-[![Version](https://img.shields.io/badge/version-4.90-a3e635?style=flat-square)](https://github.com/SaintOfBengal/beatkite-updates/releases)
+[![Version](https://img.shields.io/badge/version-4.90-a3e635?style=flat-square)](https://github.com/SaintOfBengal/BeatKite/releases)
 [![Platform](https://img.shields.io/badge/platform-Android-22c55e?style=flat-square)](#what-is-beatkite)
 [![Status](https://img.shields.io/badge/status-public%20beta%20soon-f59e0b?style=flat-square)](https://t.me/nmb_xD)
 
-[**⬇️ Releases**](https://github.com/SaintOfBengal/beatkite-updates/releases) ·
+[**⬇️ Releases**](https://github.com/SaintOfBengal/BeatKite/releases) ·
 [**📣 Channel**](https://t.me/nmb_xD) ·
 [**💬 Developer**](https://t.me/zevax) ·
-[**🔄 Update manifest**](https://raw.githubusercontent.com/SaintOfBengal/beatkite-updates/main/stable.json)
+[**🔄 Update manifest**](https://raw.githubusercontent.com/SaintOfBengal/BeatKite/main/stable.json)
 
 </div>
 
@@ -36,7 +36,7 @@ BeatKite is a premium Android music and video player built for people who live i
 
 ## Latest release
 
-### [BeatKite V4.90](https://github.com/SaintOfBengal/beatkite-updates/releases)
+### [BeatKite V4.90](https://github.com/SaintOfBengal/BeatKite/releases)
 
 - Logo artwork now reads **BeatKite** everywhere — splash, login and About, same design
 - Search keyboard auto-hides on submit/suggestion, cursor at end
@@ -46,8 +46,8 @@ BeatKite is a premium Android music and video player built for people who live i
 
 This is BeatKite's official update channel. It contains only:
 
-- [`stable.json`](https://raw.githubusercontent.com/SaintOfBengal/beatkite-updates/main/stable.json) — the signed update manifest BeatKite checks in-app
-- [Release APKs](https://github.com/SaintOfBengal/beatkite-updates/releases) attached to GitHub Releases
+- [`stable.json`](https://raw.githubusercontent.com/SaintOfBengal/BeatKite/main/stable.json) — the signed update manifest BeatKite checks in-app
+- [Release APKs](https://github.com/SaintOfBengal/BeatKite/releases) attached to GitHub Releases
 
 BeatKite verifies the manifest signature and the APK SHA-256 before offering any update. Source code is not published in this repository.
 
@@ -60,6 +60,6 @@ Channel: [N M B Universe](https://t.me/nmb_xD)
 
 <div align="center">
 
-**[BeatKite — Let it fly.](https://github.com/SaintOfBengal/beatkite-updates/releases)** 🪁
+**[BeatKite — Let it fly.](https://github.com/SaintOfBengal/BeatKite/releases)** 🪁
 
 </div>
