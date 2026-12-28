@@ -1,9 +1,9 @@
 {
-  "versionCode": 480,
-  "versionName": "4.80",
-  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v4.80/BeatKite.apk",
-  "sha256": "986a51000a537f55586e963e9c4f7a8fe1152bdcc3214d03fd278679a7b33cf8",
-  "changelog": "V4.80: BeatKite name back everywhere (logo unchanged), Folders + most-used first in Local, Bass and EQ separate On/Off (EQ Flat + Off by default), clean sliders everywhere. Fresh install (new package); sign in with Google to restore everything \u2014 keep old app until restore verified.",
+  "versionCode": 490,
+  "versionName": "4.90",
+  "apkUrl": "https://github.com/SaintOfBengal/beatkite-updates/releases/download/v4.90/BeatKite.apk",
+  "sha256": "a90ee8e5407d1c208542ff47ebf0007a7900a0ad5d3873b1fa2ab0f0b632c0a1",
+  "changelog": "V4.90: logo artwork now reads BeatKite everywhere (splash, login, About \u2014 same design), search keyboard auto-hides on submit/suggestion with cursor at end. All V4.70/V4.80 features unchanged.",
   "mandatory": false,
-  "signature": "MEYCIQCeq1jiiVcGNyucAi0Aums80LjclJYcJvaRJe9biYiCEQIhAMUd/gz+WpExBjkvG6kBhfEHdvHyrpGal+qDRlxAZ6hL"
+  "signature": "MEQCIHsDLzi79GT8MwAQmBDSjZ4BSccB2Y/4JMPQO5LkmlneAiBqSh+qbAsncjNPngtV2aRAnqX3OtTLJMqv8rQUilVrmQ=="
 }
