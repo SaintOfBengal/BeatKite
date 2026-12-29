@@ -6,14 +6,12 @@
 
 **Music, video and your whole library — in one smooth, beautiful app.**
 
-[![Version](https://img.shields.io/badge/version-5.40-a3e635?style=flat-square)](https://github.com/SaintOfBengal/BeatKite/releases)
+[![Version](https://img.shields.io/badge/version-5.50%20Ultimate-a3e635?style=flat-square)](#latest--v550-ultimate)
 [![Platform](https://img.shields.io/badge/platform-Android-22c55e?style=flat-square)](#what-is-beatkite)
 [![Status](https://img.shields.io/badge/status-public%20beta%20soon-f59e0b?style=flat-square)](https://t.me/nmb_xD)
 
-[**⬇️ Releases**](https://github.com/SaintOfBengal/BeatKite/releases) ·
 [**📣 Channel**](https://t.me/nmb_xD) ·
-[**💬 Developer**](https://t.me/zevax) ·
-[**🔄 Update manifest**](https://raw.githubusercontent.com/SaintOfBengal/BeatKite/main/stable.json)
+[**💬 Developer**](https://t.me/zevax)
 
 </div>
 
@@ -28,32 +26,31 @@ BeatKite is a premium Android music and video player built for people who live i
 - 🎧 **Online music** — search, charts, moods, radio, playlists, liked songs and history, synced with your account
 - 📁 **Local Audio & Video** — MX-style folders, albums, artists, genres, plus a full modern video player
 - 🎬 **Video player** — gestures, subtitles, audio tracks, PiP, background play, screenshot, sleep timer, A–B repeat and enhancers
-- 🎤 **Live synced lyrics** — karaoke-style, always in time with the song
+- 🎤 **Live synced lyrics** — karaoke-style, always in time with the song, with Magic romanization
 - 🔊 **Bass & EQ** — independent Bass and Equalizer controls, presets, Hi-Res / USB DAC support
 - 🎨 **Themes & Styles** — Neon Lime, iOS Glass and whole-app styles that make BeatKite feel like a different app
-- ☁️ **Auto-sync** — library, queue, settings and your exact place in every song, saved to your Google account automatically
-- ⚡ **120 fps fluid** — smooth animation everywhere, smart cache, instant repeat loads, last 50 songs offline
+- ☁️ **Auto-sync** — library, queue, settings and your exact place in every song, saved automatically
+- ⚡ **120 fps fluid** — smooth animation everywhere, smart cache, instant repeat loads
 
-## Latest release
+## Latest — V5.50 Ultimate
 
-### [BeatKite V5.40](https://github.com/SaintOfBengal/BeatKite/releases/tag/v5.40)
+1. **Smooth whole app** — transitions everywhere, Audio ↔ Video, staggered list entrances
+2. **Exact playing details** — file details strip in every style, tap for the full sheet and Signal Path
+3. **FLAC checker** — genuine percentage, fake/transcode verdict with spectral evidence
+4. **Music Finder** — Shazam-style pulsing UI with History, Charts, Auto Finder and offline queue
+5. **Growing fingerprint library** — local and played songs recognised, charts-seeded, mic matching
+6. **Compact Library** — smaller rows, your playlists up top
+7. **Podcasts** — real podcast scan, country-first, suggestions that adapt to your interests
+8. **Perfect alignment** — one spacing standard across every page
+9. **Dynamic status bar** — colours adapt to screen and artwork, always readable
+10. **Pull-to-refresh**, skeleton loading, and error cards with Retry
+11. **Queue drag-reorder**, swipe actions, Undo everywhere, mini-player swipe, haptics
+12. **Search history**, sort & filter on every list, Settings search
+13. **App shortcuts**, richer widget options, Android Auto support
+14. **Permission explanations**, onboarding, and a What's New card
+15. **Accessibility & polish** — TalkBack labels, system dark-mode follow, text size 85–130%, tablet layout
 
-Download file: [`BeatKite-V5.40.apk`](https://github.com/SaintOfBengal/BeatKite/releases/download/v5.40/BeatKite-V5.40.apk)
-
-- **AI Playlist** — save to Library and sync to your account, opens right after saving
-- **Video player recode** — reference controls, right-side menu grid, Shortcuts, Audio Track and Subtitle panels, Portrait + Landscape
-- **Whole-app smooth** — transitions everywhere, including Audio ↔ Video
-- **Hi-Res** — honest Signal Path, Pure/DSP bypass, USB DAC, ReplayGain, Parametric EQ
-- **Build 2 features** — Jam, Song Recognition, Podcast, Playlist Import, Cleanup, Share Card, Smart Sleep, Private Session, Release Alert, Scrobble + Stats
-
-## This repository
-
-This is BeatKite's official update channel. It contains only:
-
-- [`stable.json`](https://raw.githubusercontent.com/SaintOfBengal/BeatKite/main/stable.json) — the signed update manifest BeatKite checks in-app
-- [Release APKs](https://github.com/SaintOfBengal/BeatKite/releases) attached to GitHub Releases
-
-BeatKite verifies the manifest signature and the APK SHA-256 before offering any update. Source code is not published in this repository.
+Plus everything from V5.40: AI Playlist with account sync, the recoded video player, Hi-Res Signal Path with Pure/DSP bypass and USB DAC, Jam Listen Together, Playlist Import, Library Cleanup, Share Card, Smart Sleep, Private Session, Release Alerts, and Scrobble + Stats.
 
 ## Developer
 
@@ -64,6 +61,6 @@ Channel: [N M B Universe](https://t.me/nmb_xD)
 
 <div align="center">
 
-**[BeatKite — Let it fly.](https://github.com/SaintOfBengal/BeatKite/releases)** 🪁
+**BeatKite — Let it fly.** 🪁
 
 </div>
