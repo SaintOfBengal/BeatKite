@@ -1,9 +1,9 @@
 {
-  "versionCode": 520,
-  "versionName": "5.20",
-  "apkUrl": "https://github.com/SaintOfBengal/BeatKite/releases/download/v5.20/BeatKite-V5.20.apk",
-  "sha256": "907e536489340621398050a5011b85a6b094fb77d1a9253f95403ddcf5f955cb",
-  "changelog": "V5.20 fix build: lyrics never stuck (YTM timed lyrics primary, No Lyrics Found), lyrics drift fix, AI Playlist editor window add/remove songs, local video black-screen fix + Auto orientation, Local Video chips/folder/continue-watching/toast/rail label fixes.",
+  "versionCode": 530,
+  "versionName": "5.30",
+  "apkUrl": "https://github.com/SaintOfBengal/BeatKite/releases/download/v5.30/BeatKite-V5.30.apk",
+  "sha256": "a0ef2dfb8c31ab80c01a402df55d710d54f459d7df69656797d95825ebbae794",
+  "changelog": "V5.30 fix build: lyrics YTM only + Magic Banglish/Hinglish + sync per-song, local video plain-HW playback + menu/scroll/alignment + volume/brightness rails, Hi-Res at position 4, play from anywhere self-healing cache.",
   "mandatory": false,
-  "signature": "MEQCIFwzbLbkbs3Os6LuSm8PyH88v4+3VyjHEm0jEsdazAwKAiAw1Yz9j2M18LNnU9rpAYwpyDrizdyiieuUfeVb1SqbLg=="
+  "signature": "MEUCIGyLHH4Jzn3w40rlR5AzEzdCfMK/aZIhCSj0WVGCQCOKAiEA2qf/g4G1YrtUEayXoWUKBTDZzm1LiDnz+8++qreiNfg="
 }

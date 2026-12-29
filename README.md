@@ -6,7 +6,7 @@
 
 **Music, video and your whole library — in one smooth, beautiful app.**
 
-[![Version](https://img.shields.io/badge/version-5.20-a3e635?style=flat-square)](https://github.com/SaintOfBengal/BeatKite/releases)
+[![Version](https://img.shields.io/badge/version-5.30-a3e635?style=flat-square)](https://github.com/SaintOfBengal/BeatKite/releases)
 [![Platform](https://img.shields.io/badge/platform-Android-22c55e?style=flat-square)](#what-is-beatkite)
 [![Status](https://img.shields.io/badge/status-public%20beta%20soon-f59e0b?style=flat-square)](https://t.me/nmb_xD)
 
@@ -36,15 +36,15 @@ BeatKite is a premium Android music and video player built for people who live i
 
 ## Latest release
 
-### [BeatKite V5.20](https://github.com/SaintOfBengal/BeatKite/releases/tag/v5.20)
+### [BeatKite V5.30](https://github.com/SaintOfBengal/BeatKite/releases/tag/v5.30)
 
-Download file: [`BeatKite-V5.20.apk`](https://github.com/SaintOfBengal/BeatKite/releases/download/v5.20/BeatKite-V5.20.apk)
+Download file: [`BeatKite-V5.30.apk`](https://github.com/SaintOfBengal/BeatKite/releases/download/v5.30/BeatKite-V5.30.apk)
 
-- **Lyrics never stuck** — YTM timed lyrics primary, honest "No Lyrics Found", no endless searching
-- **Lyrics drift fixed** — always checked against the real song position, line-to-line and word-to-word
-- **AI Playlist editor** — see every song with artwork and details, add or remove before saving
-- **Local video fixed** — no more black screen on big files, Auto orientation picks Portrait/Landscape for you
-- **Local Video polish** — chips, folders, Continue watching, toast and rail labels cleaned up
+- **Lyrics — YTM only** — timed lyrics straight from the song's own source, Magic 💫 Banglish/Hinglish, honest "No Lyrics Found"
+- **Lyrics sync per song** — always checked against the real position, line-to-line and word-to-word
+- **Local video rebuilt** — plain hardware playback first for big HEVC files, menu/scroll/alignment fixed for Portrait and Landscape, smooth volume + brightness rails
+- **Hi-Res up top** — Local Audio grid position 4
+- **Play from anywhere** — cached songs start instantly, everything else streams and self-heals
 
 ## This repository
 
