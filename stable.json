@@ -1,9 +1,9 @@
 {
-  "versionCode": 500,
-  "versionName": "5.00",
-  "apkUrl": "https://github.com/SaintOfBengal/BeatKite/releases/download/v5.00/BeatKite-V5.00.apk",
-  "sha256": "56a6f2a68920a365b75bb8f1990f3e5c5351388c979e65d2a6401cd0c25ef76a",
-  "changelog": "V5.00: real 1GB smart cache (played songs cached as they play, most-played + last 50 offline, instant after kill, LRU auto-delete), search never pauses playing song, cursor/keyboard instant off, fixed song-name text size, many unplayable songs fixed (multi-format probe, small-file probe, authenticated fallback).",
+  "versionCode": 510,
+  "versionName": "5.10",
+  "apkUrl": "https://github.com/SaintOfBengal/BeatKite/releases/download/v5.10/BeatKite-V5.10.apk",
+  "sha256": "3ca4796c7b080f586d91920a353a67c7f361b7de203f3ecac3c70815e6394271",
+  "changelog": "V5.10: video Portrait/Landscape toggle, Featured Resume from saved position, WiFi full-song cache 1GB songs + 1GB artwork/other (2GB max, oldest auto-delete), No Lyrics Found (never null), Magic lyrics Roman transliteration, Auto + Manual lyrics sync, AutoMix/Crossfade/Gapless/Skip Silence, Volume Normalization, Smart Shuffle + Hide/Snooze, AI Playlist + Daylist, AutoEQ opt-in, AI Song Blocker in Settings.",
   "mandatory": false,
-  "signature": "MEUCIEGatSsGXSX4T9/PAclm9jkB4LBBITBjQiVetBPfoTGiAiEA02F6gUWZHmGYCExwK9PQokkR9vb2TjvRv8PUPdNmsGQ="
+  "signature": "MEUCID+RATl+tcHmjWHsSzt8GvE5uG4wLspMGaix+NvlhYDmAiEAyx8IQBk/LlNx4P9MLJk48RZd3mG0PqD+73y21k6b9ZY="
 }
