@@ -6,7 +6,7 @@
 
 **Music, video and your whole library — in one smooth, beautiful app.**
 
-[![Version](https://img.shields.io/badge/version-5.60-a3e635?style=flat-square)](#latest--v560)
+[![Version](https://img.shields.io/badge/version-5.70-a3e635?style=flat-square)](#latest--v570)
 [![Platform](https://img.shields.io/badge/platform-Android-22c55e?style=flat-square)](#what-is-beatkite)
 [![Status](https://img.shields.io/badge/status-public%20beta%20soon-f59e0b?style=flat-square)](https://t.me/nmb_xD)
 
@@ -32,24 +32,19 @@ BeatKite is a premium Android music and video player built for people who live i
 - ☁️ **Auto-sync** — library, queue, settings and your exact place in every song, saved automatically
 - ⚡ **120 fps fluid** — smooth animation everywhere, smart cache, instant repeat loads
 
-## Latest — V5.60
+## Latest — V5.70
 
-A perfection pass — twelve fixes, polished end to end:
+The remaining-roadmap build:
 
-1. **Clean Music Finder** — a simple, beautiful recognition screen with no internal details shown
-2. **Podcasts, fixed** — real podcasts only, no songs mixed in, clean rows and alignment
-3. **One menu colour** — consistent accent colours across every menu and toggle
-4. **Offline Music** — your top 100 most-played songs, cached in the background for instant playback without internet, outside the regular cache limit
-5. **Pull-to-refresh everywhere** — Home, Library, Local, Podcasts and every list
-6. **Local details bar** — exact file details and Signal Path on the playing screen for local music
-7. **Tap to minimize** — tap the small bar at the top of the player to minimize it
-8. **Swipe actions on every list** — local: Delete / Liked · online: Add to Playlist / Add to Liked
-9. **Premium haptics** — refined tactile feedback on taps, drags and actions throughout the app
-10. **Smart tabs** — switching tabs returns to where you left off; tapping the current tab returns to the top
-11. **Settings search** — quick-access search icon beside your profile
-12. **Premium widget** — artwork, details and full playback controls right from your home screen, no need to open the app
+1. **Offline Music, max speed** — your top 100 most-played songs cache first, in parallel, in the foreground and background; search to add songs or remove them
+2. **Settings Search, fixed** — every setting is indexed, including Haptics, dark mode, text size, widget and Offline Music
+3. **Hi-Res, honestly** — platform FLAC lossless playback, USB DAC detection with a real device probe, and Android 14 bit-perfect routing where supported
+4. **More formats** — APE, WavPack and DSD files are detected and played when your phone's decoder supports them, with honest messaging otherwise
+5. **Music Finder grows** — recognition keeps learning from the songs you play and your local library
+6. **Last.fm scrobbling** — connect your account and scrobble your listening; Spotify and Tidal playlist link import is fuller than before
+7. **Android Auto** — browse, search and play from your car display
 
-Plus everything from V5.50 Ultimate: smooth whole-app transitions, FLAC checker with genuine percentage, Shazam-style Music Finder, compact Library, dynamic status bar, skeleton loading, queue drag-reorder, search history, app shortcuts, Android Auto, onboarding, TalkBack labels, system dark-mode follow, text size and tablet layout — and from V5.40: AI Playlist with account sync, the recoded video player, Hi-Res Signal Path with Pure/DSP bypass and USB DAC, Jam Listen Together, Playlist Import, Library Cleanup, Share Card, Smart Sleep, Private Session, Release Alerts, and Scrobble + Stats.
+Plus everything from V5.60: clean Music Finder, real-only Podcasts, unified menu colours, Offline Music top 100, pull-to-refresh everywhere, local details bar, tap-to-minimize player, swipe actions on every list, premium haptics, smart tabs, Settings Search and the premium widget — V5.50 Ultimate: smooth whole-app transitions, FLAC checker, Shazam-style Music Finder, compact Library, dynamic status bar, skeleton loading, queue drag-reorder, search history, app shortcuts, onboarding, TalkBack labels, system dark-mode follow, text size and tablet layout — and V5.40: AI Playlist with account sync, the recoded video player, Hi-Res Signal Path with Pure/DSP bypass and USB DAC, Jam Listen Together, Playlist Import, Library Cleanup, Share Card, Smart Sleep, Private Session, Release Alerts, and Scrobble + Stats.
 
 ## Developer
 
