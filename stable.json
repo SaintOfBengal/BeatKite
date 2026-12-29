@@ -1,9 +1,9 @@
 {
-  "versionCode": 530,
-  "versionName": "5.30",
-  "apkUrl": "https://github.com/SaintOfBengal/BeatKite/releases/download/v5.30/BeatKite-V5.30.apk",
-  "sha256": "a0ef2dfb8c31ab80c01a402df55d710d54f459d7df69656797d95825ebbae794",
-  "changelog": "V5.30 fix build: lyrics YTM only + Magic Banglish/Hinglish + sync per-song, local video plain-HW playback + menu/scroll/alignment + volume/brightness rails, Hi-Res at position 4, play from anywhere self-healing cache.",
+  "versionCode": 540,
+  "versionName": "5.40",
+  "apkUrl": "https://github.com/SaintOfBengal/BeatKite/releases/download/v5.40/BeatKite-V5.40.apk",
+  "sha256": "c110426145575971022d63ae08cc7d988184b33a5ec6ad5d1e2a7a18540ae123",
+  "changelog": "V5.40 mega: AI playlist Library+YTM sync, video player recode, whole-app smooth transitions, Hi-Res signal path/Pure/USB DAC, Jam, Song Recognition, Podcast, Tidal import, Cleanup, Share Card, Smart Sleep, Private Session, Release Alert, Scrobble",
   "mandatory": false,
-  "signature": "MEUCIGyLHH4Jzn3w40rlR5AzEzdCfMK/aZIhCSj0WVGCQCOKAiEA2qf/g4G1YrtUEayXoWUKBTDZzm1LiDnz+8++qreiNfg="
+  "signature": "MEUCIHpBJyqUCiJtpWW9ZacOQQolY4slRpKmiZ1aLKaTBwVGAiEAlRs9eKQc8IvFYa5YWsTsRKry4bGozH66RtYZ0q/4Ccw="
 }
