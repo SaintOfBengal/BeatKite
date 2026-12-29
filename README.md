@@ -6,7 +6,7 @@
 
 **Music, video and your whole library — in one smooth, beautiful app.**
 
-[![Version](https://img.shields.io/badge/version-4.90-a3e635?style=flat-square)](https://github.com/SaintOfBengal/BeatKite/releases)
+[![Version](https://img.shields.io/badge/version-5.00-a3e635?style=flat-square)](https://github.com/SaintOfBengal/BeatKite/releases)
 [![Platform](https://img.shields.io/badge/platform-Android-22c55e?style=flat-square)](#what-is-beatkite)
 [![Status](https://img.shields.io/badge/status-public%20beta%20soon-f59e0b?style=flat-square)](https://t.me/nmb_xD)
 
@@ -36,13 +36,14 @@ BeatKite is a premium Android music and video player built for people who live i
 
 ## Latest release
 
-### [BeatKite V4.90](https://github.com/SaintOfBengal/BeatKite/releases)
+### [BeatKite V5.00](https://github.com/SaintOfBengal/BeatKite/releases/tag/v5.00)
 
-Download file: [`BeatKite-V4.90.apk`](https://github.com/SaintOfBengal/BeatKite/releases/download/v4.90/BeatKite-V4.90.apk)
+Download file: [`BeatKite-V5.00.apk`](https://github.com/SaintOfBengal/BeatKite/releases/download/v5.00/BeatKite-V5.00.apk)
 
-- Logo artwork now reads **BeatKite** everywhere — splash, login and About, same design
-- Search keyboard auto-hides on submit/suggestion, cursor at end
-- All previous features unchanged
+- **Real 1GB smart cache** — played songs cached as they play, most-played + last 50 offline, instant after app kill, auto-delete beyond 1GB
+- Search never pauses the playing song; cursor/keyboard instant off
+- Fixed song-name text size — long names no longer shrink or grow
+- Many unplayable songs fixed (multi-format probe + authenticated fallback)
 
 ## This repository
 
