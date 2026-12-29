@@ -6,7 +6,7 @@
 
 **Music, video and your whole library — in one smooth, beautiful app.**
 
-[![Version](https://img.shields.io/badge/version-5.10-a3e635?style=flat-square)](https://github.com/SaintOfBengal/BeatKite/releases)
+[![Version](https://img.shields.io/badge/version-5.20-a3e635?style=flat-square)](https://github.com/SaintOfBengal/BeatKite/releases)
 [![Platform](https://img.shields.io/badge/platform-Android-22c55e?style=flat-square)](#what-is-beatkite)
 [![Status](https://img.shields.io/badge/status-public%20beta%20soon-f59e0b?style=flat-square)](https://t.me/nmb_xD)
 
@@ -36,17 +36,15 @@ BeatKite is a premium Android music and video player built for people who live i
 
 ## Latest release
 
-### [BeatKite V5.10](https://github.com/SaintOfBengal/BeatKite/releases/tag/v5.10)
+### [BeatKite V5.20](https://github.com/SaintOfBengal/BeatKite/releases/tag/v5.20)
 
-Download file: [`BeatKite-V5.10.apk`](https://github.com/SaintOfBengal/BeatKite/releases/download/v5.10/BeatKite-V5.10.apk)
+Download file: [`BeatKite-V5.20.apk`](https://github.com/SaintOfBengal/BeatKite/releases/download/v5.20/BeatKite-V5.20.apk)
 
-- **Video Portrait & Landscape** — both modes, one tap to switch
-- **Resume from your exact place** — Featured Resume no longer restarts the song
-- **WiFi smart cache 2GB** — full song cached in seconds on WiFi; 1GB songs + 1GB artwork/other, oldest auto-deleted
-- **Lyrics, perfected** — "No Lyrics Found" instead of blank, Magic 💫 Roman transliteration, Auto + Manual sync, line-to-line and word-to-word
-- **AutoMix / Crossfade / Gapless / Skip Silence** + Volume Normalization
-- **Smart Shuffle, Hide & Snooze, AI Playlist, Daylist** — discovery that learns your taste
-- **AutoEQ headphone presets** (opt-in) and **AI Song Blocker** in Settings — you choose
+- **Lyrics never stuck** — YTM timed lyrics primary, honest "No Lyrics Found", no endless searching
+- **Lyrics drift fixed** — always checked against the real song position, line-to-line and word-to-word
+- **AI Playlist editor** — see every song with artwork and details, add or remove before saving
+- **Local video fixed** — no more black screen on big files, Auto orientation picks Portrait/Landscape for you
+- **Local Video polish** — chips, folders, Continue watching, toast and rail labels cleaned up
 
 ## This repository
 
