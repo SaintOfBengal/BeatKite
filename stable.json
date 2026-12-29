@@ -1,9 +1,0 @@
-{
-  "versionCode": 540,
-  "versionName": "5.40",
-  "apkUrl": "https://github.com/SaintOfBengal/BeatKite/releases/download/v5.40/BeatKite-V5.40.apk",
-  "sha256": "c110426145575971022d63ae08cc7d988184b33a5ec6ad5d1e2a7a18540ae123",
-  "changelog": "V5.40 mega: AI playlist Library+YTM sync, video player recode, whole-app smooth transitions, Hi-Res signal path/Pure/USB DAC, Jam, Song Recognition, Podcast, Tidal import, Cleanup, Share Card, Smart Sleep, Private Session, Release Alert, Scrobble",
-  "mandatory": false,
-  "signature": "MEUCIHpBJyqUCiJtpWW9ZacOQQolY4slRpKmiZ1aLKaTBwVGAiEAlRs9eKQc8IvFYa5YWsTsRKry4bGozH66RtYZ0q/4Ccw="
-}
