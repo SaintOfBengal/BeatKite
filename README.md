@@ -6,7 +6,7 @@
 
 **Music, video and your whole library — in one smooth, beautiful app.**
 
-[![Version](https://img.shields.io/badge/version-7.00-b6ff00?style=flat-square)](#latest--v700)
+[![Version](https://img.shields.io/badge/version-7.10-b6ff00?style=flat-square)](#latest--v710)
 [![Platform](https://img.shields.io/badge/platform-Android-22c55e?style=flat-square)](#what-is-dash-music)
 [![Status](https://img.shields.io/badge/status-public%20beta%20soon-f59e0b?style=flat-square)](https://t.me/nmb_xD)
 
@@ -33,13 +33,14 @@ Dash Music is a premium Android music and video player built for people who live
 - ⚡ **120 fps fluid** — smooth animation everywhere, smart cache, instant repeat loads
 - 📂 **Open with Dash Music** — tap any audio or video file in your file manager and play it here
 
-## Latest — V7.00
+## Latest — V7.10
 
-1. **Whole-app Neon Lime rebuild** — one immersive gradient world in both themes: Dark melts from deep black-green into a neon-lime glow, White from soft white into pale lime; artwork blends into the background everywhere
-2. **New design language** — elegant serif display headlines in two tones, stacked layered cards, huge artwork cards with the title inside, floating pill buttons, circular matte icon buttons and generous rounded corners on every screen
-3. **Music player rebuilt in the same language** — full-screen artwork melting into lime glow, serif song title, glowing neon play button, lime mini-player and bottom navigation with a raised search circle; bass bar, lyrics and queue unchanged in behaviour
-4. **Exactly two themes: White and Dark** — flat matte blur only, no glass effect, no borders, no green borders anywhere
-5. **Core updated too** — faster startup and scrolling, less background work while music plays, and every working feature kept: online play, Google login and sync, local audio/video, synced lyrics with Magic romanization, Bass & EQ, cache and offline music
+1. **Music Player Style** — choose in Settings, right below Theme: **1. Full immersive** or **2. Floating card**, a rounded card floating over blurred artwork with a big circular play button, pill toolbar and bass bar
+2. **Music Core mini-player** — floating rounded card with artwork, title and artist, elapsed / remaining time and shuffle, previous, pause, next and repeat controls
+3. **Wavy hold-scrub** — hold and drag the seek bar and the line rises into a smooth wave under your finger, then settles flat when you let go; preview while dragging, commit on release
+4. **Home-screen widget** — floating card with artwork, title and artist, elapsed / remaining, seek bar with thumb, and repeat, previous, pause, next and share controls that work without opening the app
+5. **Exactly two themes: White and Dark** — neon-lime identity, flat matte blur, no glass effect and no borders in the app
+6. **Core kept** — online play, Google login and sync, local audio/video, synced lyrics with Magic romanization, Bass & EQ, cache and offline music all unchanged
 
 ## This repository
 
