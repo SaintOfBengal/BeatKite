@@ -6,7 +6,7 @@
 
 **Music, video and your whole library — in one smooth, beautiful app.**
 
-[![Version](https://img.shields.io/badge/version-6.90-b6ff00?style=flat-square)](#latest--v690)
+[![Version](https://img.shields.io/badge/version-7.00-b6ff00?style=flat-square)](#latest--v700)
 [![Platform](https://img.shields.io/badge/platform-Android-22c55e?style=flat-square)](#what-is-dash-music)
 [![Status](https://img.shields.io/badge/status-public%20beta%20soon-f59e0b?style=flat-square)](https://t.me/nmb_xD)
 
@@ -33,14 +33,13 @@ Dash Music is a premium Android music and video player built for people who live
 - ⚡ **120 fps fluid** — smooth animation everywhere, smart cache, instant repeat loads
 - 📂 **Open with Dash Music** — tap any audio or video file in your file manager and play it here
 
-## Latest — V6.90
+## Latest — V7.00
 
-1. **Full audit fix round** — security, honesty and polish fixes across the whole app and backend
-2. **Hardened account & sync** — backup import locked down, login host-checked, secrets encrypted on-device, backend tokens revocable, deleted accounts stay deleted
-3. **Honest audio** — ReplayGain preamp and parametric EQ now really change the sound; the quality badge reflects the real stream format
-4. **Real Wrapped** — your actual listening year and counts; download queue now survives restarts
-5. **Neon Lime everywhere** — identity colours, contrast and touch targets polished in White and Dark
-6. **Everything kept** — online play, Google login and sync, local audio/video, YTM lyrics with Magic romanization, Bass & EQ, queue, search, cache and offline music all unchanged
+1. **Whole-app Neon Lime rebuild** — one immersive gradient world in both themes: Dark melts from deep black-green into a neon-lime glow, White from soft white into pale lime; artwork blends into the background everywhere
+2. **New design language** — elegant serif display headlines in two tones, stacked layered cards, huge artwork cards with the title inside, floating pill buttons, circular matte icon buttons and generous rounded corners on every screen
+3. **Music player rebuilt in the same language** — full-screen artwork melting into lime glow, serif song title, glowing neon play button, lime mini-player and bottom navigation with a raised search circle; bass bar, lyrics and queue unchanged in behaviour
+4. **Exactly two themes: White and Dark** — flat matte blur only, no glass effect, no borders, no green borders anywhere
+5. **Core updated too** — faster startup and scrolling, less background work while music plays, and every working feature kept: online play, Google login and sync, local audio/video, synced lyrics with Magic romanization, Bass & EQ, cache and offline music
 
 ## This repository
 
