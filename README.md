@@ -6,7 +6,7 @@
 
 **Music, video and your whole library — in one smooth, beautiful app.**
 
-[![Version](https://img.shields.io/badge/version-6.70-00e64d?style=flat-square)](#latest--v670)
+[![Version](https://img.shields.io/badge/version-6.80-b6ff00?style=flat-square)](#latest--v680)
 [![Platform](https://img.shields.io/badge/platform-Android-22c55e?style=flat-square)](#what-is-dash-music)
 [![Status](https://img.shields.io/badge/status-public%20beta%20soon-f59e0b?style=flat-square)](https://t.me/nmb_xD)
 
@@ -28,17 +28,18 @@ Dash Music is a premium Android music and video player built for people who live
 - 🎬 **Video player** — gestures, subtitles, audio tracks, PiP, background play, screenshot, sleep timer, A–B repeat, FPS Booster and UHD Enhanced upscaler
 - 🎤 **Live synced lyrics** — karaoke-style, always in time with the song, with Magic romanization
 - 🔊 **Bass & EQ** — independent Bass and Equalizer controls, presets, Hi-Res / USB DAC support
-- 🎨 **Themes** — Neon Green flagship, Dash Light, Dash Dark, Dash Violet and Dash Volt, with iOS-style blur glass across the whole app in every theme
+- 🎨 **Themes** — exactly two: **White** and **Dark**, both with neon-lime identity, on a flat matte-blur material (no glass effect, no borders)
 - ☁️ **Auto-sync** — library, queue, settings and your exact place in every song, saved automatically
 - ⚡ **120 fps fluid** — smooth animation everywhere, smart cache, instant repeat loads
 - 📂 **Open with Dash Music** — tap any audio or video file in your file manager and play it here
 
-## Latest — V6.70
+## Latest — V6.80
 
-1. **Neon Green flagship theme** — vivid neon green glow on deep black-green surfaces, tinting the glass navbar, mini-player and player; first in the theme picker, your saved theme is never force-switched
-2. **Glass themes removed, glass everywhere** — Dash Glass / Dash Glass Dark are gone as choices (saved glass users move to Dash Light / Dash Dark automatically); the iOS blur material now covers navbar, mini-player, player, sheets, menus, dialogs and cards in every theme — soft colour glow through strong blur, never readable background text
-3. **Open UI motion** — spring + fade + slide + scale sequenced everywhere: mini-player drag preview that commits or springs back, artwork anchor into the full player, scrub bar that grows under your finger, favourite pop, nav indicator spring, swipe-action previews
-4. **Everything kept** — online play, Google login and sync, local audio/video, YTM lyrics with Magic romanization, Bass & EQ, queue, search, cache and offline music all unchanged
+1. **Glass removed from the whole app** — no glass effect, no glossy highlight, no bright edges or borders anywhere; every surface is now flat matte blur with strong tint, so background text never reads through sheets, navbar or mini-player
+2. **Exactly two themes: White and Dark** — both carry the neon-lime identity (Dark is the main theme and fresh-install default); older saved themes move automatically to the nearest of the two
+3. **Clean video player** — controls float directly over the video with soft scrims only; the big bordered panels are gone, the FPS counter and FPS/UHD pills sit inside the safe area with no clipping or overlap, in portrait and landscape
+4. **New logo** — three stacked neon-lime chevrons forming a fast-forward play symbol on deep black, across launcher icon, splash, login, About and widget
+5. **Everything kept** — online play, Google login and sync, local audio/video, YTM lyrics with Magic romanization, Bass & EQ, queue, search, cache and offline music all unchanged
 
 ## This repository
 
